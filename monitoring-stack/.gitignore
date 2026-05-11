@@ -1,0 +1,17 @@
+# Secrets
+*.env
+.env
+alertmanager/secrets/
+smtp_password.txt
+
+# Data volumes
+prometheus_data/
+grafana_data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
